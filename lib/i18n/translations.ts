@@ -44,7 +44,7 @@ export const translations = {
     },
     ecosystem: {
       title: '生态架构',
-      subtitle: '数据感知 (MCP) + 策略逻辑 (Skills) + 执行运行时 (LoongClaw)',
+      subtitle: '数据感知 (MCP) + 策略逻辑 (Skills) + 执行运行时 (Core)',
       layers: {
         perception: {
           title: '感知层 (Perception)',
